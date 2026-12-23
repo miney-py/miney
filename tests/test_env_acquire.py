@@ -127,7 +127,7 @@ def test_instructions_still_work_without_a_version():
 
 
 def test_instructions_warn_that_a_distribution_package_may_be_too_old():
-    assert "5.7" in install_instructions(RELEASE)
+    assert "5.11" in install_instructions(RELEASE)
 
 
 def _luanti_zip() -> bytes:

@@ -69,7 +69,7 @@ local function enforce_min_engine_version(required)
     end
 end
 
-enforce_min_engine_version({5, 7, 0})
+enforce_min_engine_version({5, 11, 0})
 
 local function is_local_address(addr)
     return addr == "::ffff:127.0.0.1" or addr == "127.0.0.1"
